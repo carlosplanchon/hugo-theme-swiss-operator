@@ -36,7 +36,7 @@ No gradients, no hero sections, no visual noise. Just a clean reading surface an
 
 ## Requirements
 
-- Hugo **0.110.0+**
+- Hugo **0.158.0+**
 - Go **1.21+** (only required for Hugo Modules installation)
 
 ---
@@ -83,7 +83,7 @@ Below is a full annotated `hugo.toml`:
 
 ```toml
 baseURL = 'https://example.com/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = 'My Swiss Blog'
 theme = 'swiss-operator'
 

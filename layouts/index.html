@@ -24,8 +24,8 @@
           <a href="{{ .RelPermalink }}" style="text-decoration:none;color:inherit;">{{ .Title }}</a>
         </h3>
         
-        {{ if .Params.description }}
-          <p class="card-description">{{ .Params.description }}</p>
+        {{ if .Description }}
+          <p class="card-description">{{ .Description }}</p>
         {{ end }}
       </article>
     {{ end }}

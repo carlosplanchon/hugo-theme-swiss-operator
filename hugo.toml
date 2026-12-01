@@ -1,5 +1,5 @@
 baseURL = 'https://example.com/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = 'My Swiss Blog'
 theme = 'swiss-operator'
 
@@ -44,6 +44,5 @@ colors = { Engineering = "#0055FF", Aviation = "#E62B1E", Design = "#000000" }
 
 [module]
   [module.hugoVersion]
-    extended = true
-    min = "0.120.0"
+    min = "0.158.0"
 
