@@ -1,48 +1,7 @@
-baseURL = 'https://example.com/'
-locale = 'en-us'
-title = 'My Swiss Blog'
-theme = 'swiss-operator'
-
-[services.googleAnalytics]
-id = "G-XXXXXXXXXX"
-
-[outputs]
-home = ['html', 'rss']
-section = ['html', 'rss']
-
-[params]
-description = "A personal blog about your topics"
-postsPerPage = 10
-favicon = "/favicon.svg"
-
-[params.social]
-github = "https://github.com/username"
-linkedin = "https://linkedin.com/in/username"
-x = "https://x.com/username"
-instagram = "https://instagram.com/username"
-facebook = "https://facebook.com/username"
-
-[params.theme]
-accentBlue = "#0055FF"
-accentRed = "#E62B1E"
-showRss = true
-localFonts = false  # Set to true to use locally hosted fonts instead of Google Fonts
-
-[params.categories]
-colors = { Engineering = "#0055FF", Aviation = "#E62B1E", Design = "#000000" }
-
-# Enable comments (Remark42)
-# [params.remark42]
-# url = "https://your-remark42-instance.com"
-# site = "blog"
-
-# Main navigation menu
-[[menu.main]]
-  name   = "About"
-  url    = "/about/"
-  weight = 1
+# Theme configuration. Hugo merges this file into every site that uses the theme,
+# so it must not carry example values: they would show up on those sites.
+# For a complete example configuration, see exampleSite/hugo.toml.
 
 [module]
   [module.hugoVersion]
     min = "0.158.0"
-
