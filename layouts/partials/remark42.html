@@ -13,6 +13,7 @@
   var remark_config = {
     host: "{{ .Site.Params.remark42.url }}",
     site_id: "{{ .Site.Params.remark42.site }}",
+    url: "{{ .Permalink }}",
     theme: (function() {
       var t = document.documentElement.getAttribute('data-theme');
       if (!t) t = localStorage.getItem('theme');
