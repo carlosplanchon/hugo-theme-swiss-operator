@@ -4,6 +4,7 @@
 <title>{{ block "title" . }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
 
 <meta name="description" content="{{ .Description | default site.Params.description }}">
+{{ if ne .Kind "404" }}<link rel="canonical" href="{{ .Permalink }}">{{ end }}
 
 <script>
   (function() {
